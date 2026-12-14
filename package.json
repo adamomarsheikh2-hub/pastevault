@@ -1,0 +1,25 @@
+{
+  "name": "pastevault",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A calm, private vault for the text and links you want to keep.",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node scripts/browser-check.js",
+    "check": "npm test && npm run test:e2e"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

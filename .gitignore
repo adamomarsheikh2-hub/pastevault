@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Runtime data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Test and browser artifacts
+shots/
+coverage/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.impeccable/
